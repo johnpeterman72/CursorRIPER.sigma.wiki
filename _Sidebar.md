@@ -60,6 +60,12 @@
 - [🏢 Enterprise Features](Enterprise-Features)
 
 ---
+### 🔧 [Troubleshooting](Common-Issues)
+Get help when needed
+- [Common Issues](Common-Issues)
+- [FAQ](FAQ)
+- [Error Messages](Error-Messages)
+- [Debug Guide](Debug-Guide)
 ---
 
 **[← Back to Home](../Home)**
