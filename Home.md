@@ -24,9 +24,9 @@ CursorRIPER♦Σ is a revolutionary framework that:
 
 ## 📚 Wiki Navigation
 
-### 🚀 [Getting Started](/Installation)
+### 🚀 [Getting Started](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Installation)
 New to CursorRIPER♦Σ? Start here!
-- [Installation Guide](/Installation)
+- [Installation Guide](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Installation)
 - [Quick Start (5 minutes)]/Quick-Start)
 - [Your First Project](/First-Project)
 - [Basic Workflow](/Basic-Workflow)
