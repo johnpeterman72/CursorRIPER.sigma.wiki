@@ -48,9 +48,9 @@
 ### MCP Integration
 - [📋 Overview](MCP-Overview)
 - [🐙 GitHub Integration](GitHub-Integration)
-- [🔍 Web Search](/Web-Search)
+- [🔍 Web Search](Web-Search)
 - [🎭 Browser Automation](Browser-Automation)
-- [🐳 Docker Integration]Docker-Integration)
+- [🐳 Docker Integration](Docker-Integration)
 
 ### BMAD Enterprise
 - [📋 Overview](BMAD-Overview)
