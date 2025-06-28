@@ -15,5 +15,15 @@
 - [📊 Phase Management](Phase-Management)
 
 ---
+## ⚡ Features
+
+- [🛡️ Code Protection](Code-Protection)
+- [📎 Context References](Context-References)
+- [🔐 Permission System](Permission-System)
+- [🔗 Cross-References](Cross-References)
+- [💾 Backup System](Backup-System)
+
+---
+---
 
 **[← Back to Home](../Home)**
