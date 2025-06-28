@@ -1,1 +1,11 @@
-[_Sidebar.md](https://github.com/user-attachments/files/20962850/_Sidebar.md)
+## 🧠 Core Concepts
+
+- [🏗️ Framework Overview](Framework-Overview)
+- [🔄 RIPER Modes](RIPER-Modes)
+- [💾 Memory System](Memory-System)
+- [🔣 Symbolic Notation](Symbolic-Notation)
+- [📊 Phase Management](Phase-Management)
+
+---
+
+**[← Back to Home](../Home)**
