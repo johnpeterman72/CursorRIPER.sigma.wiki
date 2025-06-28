@@ -60,7 +60,7 @@
 - [🏢 Enterprise Features](Enterprise-Features)
 
 ---
-### 🔧 [Troubleshooting](Common-Issues)
+### 🔧 Troubleshooting
 Get help when needed
 - [Common Issues](Common-Issues)
 - [FAQ](FAQ)
