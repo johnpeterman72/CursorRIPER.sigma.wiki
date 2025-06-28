@@ -157,6 +157,7 @@ When reporting issues, please include:
 - [Community Guidelines](Community-Guidelines.md)
 - [Contributing](Contributing.md)
 - [Support Channels](Support.md)
+- **Community**: [GitHub Discussions](https://github.com/johnpeterman72/CursorRIPER.sigma/discussions)
 
 ---
 
@@ -167,7 +168,9 @@ When reporting issues, please include:
 
 *Last Updated: June 28, 2025*  
 *Framework Version: CursorRIPER.sigma v1.0+*
+---
 
+*For the original verbose framework, see [CursorRIPER](https://github.com/johnpeterman72/CursorRIPER)*
 ---
 
 **[← Back to Home](../Home)**
