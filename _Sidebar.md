@@ -46,18 +46,18 @@
 ## 🔌 Advanced
 
 ### MCP Integration
-- [📋 Overview](MCP-Integration/Overview)
-- [🐙 GitHub Integration](MCP-Integration/GitHub-Integration)
-- [🔍 Web Search](MCP-Integration/Web-Search)
-- [🎭 Browser Automation](MCP-Integration/Browser-Automation)
-- [🐳 Docker Integration](MCP-Integration/Docker-Integration)
+- [📋 Overview](MCP-Overview)
+- [🐙 GitHub Integration](GitHub-Integration)
+- [🔍 Web Search](/Web-Search)
+- [🎭 Browser Automation](Browser-Automation)
+- [🐳 Docker Integration]Docker-Integration)
 
 ### BMAD Enterprise
-- [📋 Overview](BMAD-Enterprise/Overview)
-- [👥 Role System](BMAD-Enterprise/Role-System)
-- [📄 PRD Management](BMAD-Enterprise/PRD-Management)
-- [🚦 Quality Gates](BMAD-Enterprise/Quality-Gates)
-- [🏢 Enterprise Features](BMAD-Enterprise/Enterprise-Features)
+- [📋 Overview](BMAD-Overview)
+- [👥 Role System](Role-System)
+- [📄 PRD Management](PRD-Management)
+- [🚦 Quality Gates](Quality-Gates)
+- [🏢 Enterprise Features](Enterprise-Features)
 
 ---
 ---
