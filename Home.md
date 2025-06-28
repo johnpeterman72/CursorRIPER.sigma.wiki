@@ -133,7 +133,7 @@ Ready to revolutionize your AI-assisted development?
 
 <div align="center">
 
-### ⚡ [Start with Installation →](/Installation)
+### ⚡ [Start with Installation →](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Installation)
 
 </div>
 
