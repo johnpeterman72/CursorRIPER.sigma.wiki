@@ -43,6 +43,23 @@
 - [📖 API Reference](API-Reference)
 
 ---
+## 🔌 Advanced
+
+### MCP Integration
+- [📋 Overview](MCP-Integration/Overview)
+- [🐙 GitHub Integration](MCP-Integration/GitHub-Integration)
+- [🔍 Web Search](MCP-Integration/Web-Search)
+- [🎭 Browser Automation](MCP-Integration/Browser-Automation)
+- [🐳 Docker Integration](MCP-Integration/Docker-Integration)
+
+### BMAD Enterprise
+- [📋 Overview](BMAD-Enterprise/Overview)
+- [👥 Role System](BMAD-Enterprise/Role-System)
+- [📄 PRD Management](BMAD-Enterprise/PRD-Management)
+- [🚦 Quality Gates](BMAD-Enterprise/Quality-Gates)
+- [🏢 Enterprise Features](BMAD-Enterprise/Enterprise-Features)
+
+---
 ---
 
 **[← Back to Home](../Home)**
