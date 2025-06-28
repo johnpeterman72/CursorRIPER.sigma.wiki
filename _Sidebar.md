@@ -152,6 +152,13 @@ When reporting issues, please include:
 - **Community Forum**: https://community.cursoriper.com
 
 ---
+## 📞 **Support & Community**
+- [FAQ](FAQ.md)
+- [Community Guidelines](Community-Guidelines.md)
+- [Contributing](Contributing.md)
+- [Support Channels](Support.md)
+
+---
 
 ## 📋 **Release Notes**
 - [Changelog](Changelog.md)
