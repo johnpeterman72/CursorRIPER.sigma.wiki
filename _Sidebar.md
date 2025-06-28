@@ -33,6 +33,16 @@
 - [👥 Team Collaboration](Team-Collaboration)
 
 ---
+
+## 📋 Reference
+
+- [🔣 Symbol Reference](Symbol-Reference)
+- [⌨️ Command Reference](Command-Reference)
+- [🔄 Mode Reference](Mode-Reference)
+- [🔐 Permission Matrix](Permission-Matrix)
+- [📖 API Reference](API-Reference)
+
+---
 ---
 
 **[← Back to Home](../Home)**
