@@ -24,63 +24,63 @@ CursorRIPER♦Σ is a revolutionary framework that:
 
 ## 📚 Wiki Navigation
 
-### 🚀 [Getting Started](Getting-Started/Installation)
+### 🚀 [Getting Started](/Installation)
 New to CursorRIPER♦Σ? Start here!
-- [Installation Guide](Getting-Started/Installation)
-- [Quick Start (5 minutes)](Getting-Started/Quick-Start)
-- [Your First Project](Getting-Started/First-Project)
-- [Basic Workflow](Getting-Started/Basic-Workflow)
+- [Installation Guide](/Installation)
+- [Quick Start (5 minutes)]/Quick-Start)
+- [Your First Project](/First-Project)
+- [Basic Workflow](/Basic-Workflow)
 
-### 🧠 [Core Concepts](Core-Concepts/Framework-Overview)
+### 🧠 [Core Concepts](/Framework-Overview)
 Understand the fundamentals
-- [Framework Overview](Core-Concepts/Framework-Overview)
-- [RIPER Modes Explained](Core-Concepts/RIPER-Modes)
-- [Memory System (σ₁-σ₆)](Core-Concepts/Memory-System)
-- [Symbolic Notation](Core-Concepts/Symbolic-Notation)
-- [Project Phases](Core-Concepts/Phase-Management)
+- [Framework Overview](/Framework-Overview)
+- [RIPER Modes Explained](/RIPER-Modes)
+- [Memory System (σ₁-σ₆)](/Memory-System)
+- [Symbolic Notation](/Symbolic-Notation)
+- [Project Phases](/Phase-Management)
 
-### ⚡ [Features](Features/Code-Protection)
+### ⚡ [Features](/Code-Protection)
 Explore powerful capabilities
-- [Code Protection System](Features/Code-Protection)
-- [Context References](Features/Context-References)
-- [Permission Management](Features/Permission-System)
-- [Cross-References](Features/Cross-References)
-- [Backup System](Features/Backup-System)
+- [Code Protection System](/Code-Protection)
+- [Context References](/Context-References)
+- [Permission Management](/Permission-System)
+- [Cross-References](/Cross-References)
+- [Backup System](/Backup-System)
 
-### 📖 [Guides](Guides/Mode-Transitions)
+### 📖 [Guides](/Mode-Transitions)
 Step-by-step tutorials
-- [Mode Transitions](Guides/Mode-Transitions)
-- [Memory Management](Guides/Memory-Management)
-- [Protection Workflow](Guides/Protection-Workflow)
-- [Context Management](Guides/Context-Management)
-- [Team Collaboration](Guides/Team-Collaboration)
+- [Mode Transitions](/Mode-Transitions)
+- [Memory Management](/Memory-Management)
+- [Protection Workflow](/Protection-Workflow)
+- [Context Management](/Context-Management)
+- [Team Collaboration](/Team-Collaboration)
 
-### 📋 [Reference](Reference/Symbol-Reference)
+### 📋 [Reference](/Symbol-Reference)
 Complete documentation
-- [Symbol Reference (🔣)](Reference/Symbol-Reference)
-- [Command Reference (!)](Reference/Command-Reference)
-- [Mode Reference (Ω)](Reference/Mode-Reference)
-- [Permission Matrix (ℙ)](Reference/Permission-Matrix)
-- [API Reference](Reference/API-Reference)
+- [Symbol Reference (🔣)](/Symbol-Reference)
+- [Command Reference (!)](/Command-Reference)
+- [Mode Reference (Ω)](/Mode-Reference)
+- [Permission Matrix (ℙ)](/Permission-Matrix)
+- [API Reference](/API-Reference)
 
-### 🔌 [Advanced](Advanced/MCP-Integration/Overview)
+### 🔌 [Advanced](/MCP-Integration/Overview)
 Optional integrations
-- **[MCP Services](Advanced/MCP-Integration/Overview)**
-  - [GitHub Integration](Advanced/MCP-Integration/GitHub-Integration)
-  - [Web Search](Advanced/MCP-Integration/Web-Search)
-  - [Browser Automation](Advanced/MCP-Integration/Browser-Automation)
-  - [Docker Integration](Advanced/MCP-Integration/Docker-Integration)
-- **[BMAD Enterprise](Advanced/BMAD-Enterprise/Overview)**
-  - [Role System](Advanced/BMAD-Enterprise/Role-System)
-  - [PRD Management](Advanced/BMAD-Enterprise/PRD-Management)
-  - [Quality Gates](Advanced/BMAD-Enterprise/Quality-Gates)
+- **[MCP Services](/MCP-Integration/Overview)**
+  - [GitHub Integration](/MCP-Integration/GitHub-Integration)
+  - [Web Search](/MCP-Integration/Web-Search)
+  - [Browser Automation](/MCP-Integration/Browser-Automation)
+  - [Docker Integration](/MCP-Integration/Docker-Integration)
+- **[BMAD Enterprise](/BMAD-Enterprise/Overview)**
+  - [Role System](/BMAD-Enterprise/Role-System)
+  - [PRD Management](/BMAD-Enterprise/PRD-Management)
+  - [Quality Gates](/BMAD-Enterprise/Quality-Gates)
 
-### 🔧 [Troubleshooting](Troubleshooting/Common-Issues)
+### 🔧 [Troubleshooting](/Common-Issues)
 Get help when needed
-- [Common Issues](Troubleshooting/Common-Issues)
-- [FAQ](Troubleshooting/FAQ)
-- [Error Messages](Troubleshooting/Error-Messages)
-- [Debug Guide](Troubleshooting/Debug-Guide)
+- [Common Issues](/Common-Issues)
+- [FAQ](/FAQ)
+- [Error Messages](/Error-Messages)
+- [Debug Guide](/Debug-Guide)
 
 ## 🎓 Quick Reference
 
@@ -133,7 +133,7 @@ Ready to revolutionize your AI-assisted development?
 
 <div align="center">
 
-### ⚡ [Start with Installation →](Getting-Started/Installation)
+### ⚡ [Start with Installation →](/Installation)
 
 </div>
 
