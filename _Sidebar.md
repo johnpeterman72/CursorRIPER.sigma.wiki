@@ -153,6 +153,11 @@ When reporting issues, please include:
 
 ---
 
+## 📋 **Release Notes**
+- [Changelog](Changelog.md)
+- [Migration Guides](Migration-Guides.md)
+- [Breaking Changes](Breaking-Changes.md)
+
 *Last Updated: June 28, 2025*  
 *Framework Version: CursorRIPER.sigma v1.0+*
 
