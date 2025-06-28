@@ -27,50 +27,50 @@ CursorRIPER♦Σ is a revolutionary framework that:
 ### 🚀 [Getting Started](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Installation)
 New to CursorRIPER♦Σ? Start here!
 - [Installation Guide](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Installation)
-- [Quick Start (5 minutes)]/Quick-Start)
-- [Your First Project](/First-Project)
-- [Basic Workflow](/Basic-Workflow)
+- [Quick Start (5 minutes)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Quick-Start)
+- [Your First Project](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/First-Project)
+- [Basic Workflow](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Basic-Workflow)
 
 ### 🧠 [Core Concepts](/Framework-Overview)
 Understand the fundamentals
-- [Framework Overview](/Framework-Overview)
-- [RIPER Modes Explained](/RIPER-Modes)
-- [Memory System (σ₁-σ₆)](/Memory-System)
-- [Symbolic Notation](/Symbolic-Notation)
-- [Project Phases](/Phase-Management)
+- [Framework Overview](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Framework-Overview)
+- [RIPER Modes Explained](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/RIPER-Modes)
+- [Memory System (σ₁-σ₆)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Memory-System)
+- [Symbolic Notation](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Symbolic-Notation)
+- [Project Phases](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Phase-Management)
 
-### ⚡ [Features](/Code-Protection)
+### ⚡ [Features](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Code-Protection)
 Explore powerful capabilities
-- [Code Protection System](/Code-Protection)
-- [Context References](/Context-References)
-- [Permission Management](/Permission-System)
-- [Cross-References](/Cross-References)
-- [Backup System](/Backup-System)
+- [Code Protection System](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Code-Protection)
+- [Context References](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Context-References)
+- [Permission Management](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Permission-System)
+- [Cross-References](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Cross-References)
+- [Backup System](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Backup-System)
 
-### 📖 [Guides](/Mode-Transitions)
+### 📖 [Guides](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Mode-Transitions)
 Step-by-step tutorials
-- [Mode Transitions](/Mode-Transitions)
-- [Memory Management](/Memory-Management)
-- [Protection Workflow](/Protection-Workflow)
-- [Context Management](/Context-Management)
-- [Team Collaboration](/Team-Collaboration)
+- [Mode Transitions](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Mode-Transitions)
+- [Memory Management](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Memory-Management)
+- [Protection Workflow](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Protection-Workflow)
+- [Context Management](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Context-Management)
+- [Team Collaboration](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Team-Collaboration)
 
-### 📋 [Reference](/Symbol-Reference)
+### 📋 [Reference](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Symbol-Reference)
 Complete documentation
-- [Symbol Reference (🔣)](/Symbol-Reference)
-- [Command Reference (!)](/Command-Reference)
-- [Mode Reference (Ω)](/Mode-Reference)
-- [Permission Matrix (ℙ)](/Permission-Matrix)
-- [API Reference](/API-Reference)
+- [Symbol Reference (🔣)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Symbol-Reference)
+- [Command Reference (!)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Command-Reference)
+- [Mode Reference (Ω)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Mode-Reference)
+- [Permission Matrix (ℙ)](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Permission-Matrix)
+- [API Reference](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/API-Reference)
 
-### 🔌 [Advanced](/MCP-Integration/Overview)
+### 🔌 [Advanced](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/MCP-Overview)
 Optional integrations
-- **[MCP Services](/MCP-Integration/Overview)**
-  - [GitHub Integration](/MCP-Integration/GitHub-Integration)
-  - [Web Search](/MCP-Integration/Web-Search)
-  - [Browser Automation](/MCP-Integration/Browser-Automation)
-  - [Docker Integration](/MCP-Integration/Docker-Integration)
-- **[BMAD Enterprise](/BMAD-Enterprise/Overview)**
+- **[MCP Services](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/MCP-Overview)**
+  - [GitHub Integration](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/GitHub-Integration)
+  - [Web Search](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Web-Search)
+  - [Browser Automation](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Browser-Automation)
+  - [Docker Integration](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/Docker-Integration)
+- **[BMAD Enterprise](https://github.com/johnpeterman72/CursorRIPER.sigma/wiki/BMAD-Overview)**
   - [Role System](/BMAD-Enterprise/Role-System)
   - [PRD Management](/BMAD-Enterprise/PRD-Management)
   - [Quality Gates](/BMAD-Enterprise/Quality-Gates)
