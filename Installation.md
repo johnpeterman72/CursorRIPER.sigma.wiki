@@ -34,7 +34,7 @@ Copy the essential files to your project:
 
 ```bash
 # Copy the framework rule file to your project
-cp RIPERsigma1.0.5.mdc /your/project/path/.cursor/rules/
+cp ripersigma105.mdc /your/project/path/.cursor/rules/
 
 # Optionally copy documentation
 cp -r docs /your/project/path/
@@ -125,12 +125,12 @@ To verify everything is working:
 
 ### "Memory bank not created"
 - Verify you typed `/start`
-- Check write permissions in project directory
+- Check write permissions in the project directory
 - Try creating manually: `mkdir -p memory-bank/backups`
 
 ### "MCP services not working"
 - Verify Node.js is installed: `node --version`
-- Check environment variables are set
+- Check that environment variables are set
 - Ensure services are globally installed
 - See [MCP Setup Guides](../Advanced/MCP-Integration/Overview)
 
